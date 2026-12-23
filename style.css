@@ -265,3 +265,9 @@ aside p a { display:inline !important }
 
 .bells th { white-space: nowrap }
 .bells td { white-space: nowrap }
+
+button[data-open="sps"],
+.banner,
+#sps {
+    display: none !important;
+}
