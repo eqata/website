@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Группа | Максим Кучеров</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="images/mark.svg" />
+    <script defer src="script.js"></script>
+    <meta
+      name="description"
+      content="Группа. Личный сайт Максима Кучерова, студента СКФУ, группа ПИЖ-б-о-26-1."
+    />
+    <link rel="canonical" href="https://eqata.github.io/website/group.html" />
+  </head>
+  <body id="top">
+    <header>
+      <div class="bar wrap">
+        <a href="index.html" class="brand">
+          <img src="images/mark.svg" width="46" height="32" alt="" />
+          KUCHEROV
+          <span>.dev</span>
+        </a>
+        <button id="burger" aria-controls="nav" aria-expanded="false" aria-label="Меню">
+          <i></i>
+          <i></i>
+          <i></i>
+        </button>
+        <nav id="nav" aria-label="Разделы">
+          <a href="index.html">Главная</a>
+          <a href="about.html">Обо мне</a>
+          <a href="friends.html">Друзья</a>
+          <a href="hobby.html">Увлечения</a>
+          <a href="group.html" aria-current="page" class="active">Группа</a>
+          <button data-open="sps">
+            SPS
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12h6l3-9 4 18 3-9h6"></path></svg>
+          </button>
+        </nav>
+        <div class="tools">
+          <button id="theme" aria-label="Переключить тему" title="Переключить тему">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+              ></path></svg
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"></path>
+            </svg>
+          </button>
+          <a class="github" href="https://github.com/eqata" target="_blank" rel="noopener noreferrer">
+            GitHub
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <small>Портфолио / 04</small>
+        <h1>
+          Моя группа<span>.</span>
+        </h1>
+      </div>
+      <section class="gallery panel" id="aboutgroup">
+        <img src="images/group.jpg" alt="Общая фотография нашей группы" />
+        <div>
+          <h2>ПИЖ-б-о-26-1</h2>
+          <p>
+            Учимся на программной инженерии в СКФУ. В нашей группе очень дружелюбные и добрые люди.
+            <br />
+          </p>
+          <p><a href="#subjects">Перейти к изучаемым дисциплинам</a></p>
+          <div class="actions">
+            <button
+              class="btn"
+              aria-expanded="false"
+              data-toggle="schedule"
+              aria-controls="schedule"
+              id="showSchedule"
+            >
+              Показать расписание
+            </button>
+            <a href="#registration">Регистрация ↓</a>
+          </div>
+        </div>
+      </section>
+      <section class="panel" id="schedule" hidden="hidden">
+        <h2>21–26 декабря 2026</h2>
+        <label>
+          Поиск по расписанию
+          <input type="search" id="search" placeholder="День, предмет или аудитория" />
+        </label>
+        <div class="scroll" tabindex="0" role="region" aria-label="Расписание">
+          <table id="lessons">
+            <caption>Расписание занятий</caption>
+            <thead>
+              <tr>
+                <th scope="col">День</th>
+                <th scope="col">Пара</th>
+                <th scope="col">Время</th>
+                <th scope="col">Предмет</th>
+                <th scope="col">Аудитория</th>
+                <th scope="col">Вид занятия</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="2">
+                  Понедельник
+                  <br />
+                  21 декабря
+                </th>
+                <td>5</td>
+                <td>15:00–16:30</td>
+                <td>Введение в программирование и алгоритмы</td>
+                <td>9-314</td>
+                <td>Лабораторная работа</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>16:50–18:20</td>
+                <td>Информационные технологии и программирование</td>
+                <td>9-314</td>
+                <td>Лабораторная работа</td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="4">
+                  Вторник
+                  <br />
+                  22 декабря
+                </th>
+                <td>1</td>
+                <td>08:00–09:30</td>
+                <td>Физическая культура и спорт</td>
+                <td>9-302</td>
+                <td>Практическое занятие</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>09:40–11:10</td>
+                <td>Алгебра</td>
+                <td>22-117</td>
+                <td>Практическое занятие</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>11:20–12:50</td>
+                <td>Введение в математический анализ</td>
+                <td>9-102</td>
+                <td>Лекция</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>13:20–14:50</td>
+                <td>История России</td>
+                <td>9-2А</td>
+                <td>Лекция</td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="2">
+                  Среда
+                  <br />
+                  23 декабря
+                </th>
+                <td>5</td>
+                <td>15:00–16:30</td>
+                <td>Введение во frontend-разработку</td>
+                <td>9-326</td>
+                <td>Лабораторная работа</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>16:50–18:20</td>
+                <td>История России</td>
+                <td>9-519А</td>
+                <td>Практическое занятие</td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="3">
+                  Четверг
+                  <br />
+                  24 декабря
+                </th>
+                <td>1</td>
+                <td>08:00–09:30</td>
+                <td>Английский язык</td>
+                <td>9-509А</td>
+                <td>Практическое занятие</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>09:40–11:10</td>
+                <td>Английский язык</td>
+                <td>9-509А</td>
+                <td>Практическое занятие</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>11:20–12:50</td>
+                <td>Введение в математический анализ</td>
+                <td>9-428А</td>
+                <td>Лабораторная работа</td>
+              </tr>
+            </tbody>
+            <tbody class="remote">
+              <tr>
+                <th scope="rowgroup" rowspan="2">
+                  Пятница
+                  <br />
+                  25 декабря
+                </th>
+                <td>6</td>
+                <td>16:50–18:20</td>
+                <td>Введение в DevOps</td>
+                <td>ВКС</td>
+                <td>Лекция</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>18:30–20:00</td>
+                <td>Введение в DevOps</td>
+                <td>ВКС</td>
+                <td>Лекция</td>
+              </tr>
+            </tbody>
+            <tbody class="remote">
+              <tr>
+                <th scope="rowgroup" rowspan="1">
+                  Суббота
+                  <br />
+                  26 декабря
+                </th>
+                <td>5</td>
+                <td>15:00–16:30</td>
+                <td>Проектная деятельность</td>
+                <td>ВКС</td>
+                <td>Практическое занятие</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="6" id="total" aria-live="polite">Занятий за неделю — 14</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+        <details>
+          <summary>Расписание звонков СКФУ</summary>
+          <div class="scroll" tabindex="0" role="region" aria-label="Звонки">
+            <table class="bells">
+              <thead>
+                <tr>
+                  <th scope="col">1 пара</th>
+                  <th scope="col">2 пара</th>
+                  <th scope="col">3 пара</th>
+                  <th scope="col">4 пара</th>
+                  <th scope="col">5 пара</th>
+                  <th scope="col">6 пара</th>
+                  <th scope="col">7 пара</th>
+                  <th scope="col">8 пара</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>08:00–09:30</td>
+                  <td>09:40–11:10</td>
+                  <td>11:20–12:50</td>
+                  <td>13:20–14:50</td>
+                  <td>15:00–16:30</td>
+                  <td>16:50–18:20</td>
+                  <td>18:30–20:00</td>
+                  <td>20:10–21:40</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Большие перемены с 12:50 до 13:20 и с 16:30 до 16:50.</p>
+        </details>
+      </section>
+      <div class="lower">
+        <aside class="side panel">
+          <h3>На странице</h3>
+          <a href="#aboutgroup">О группе</a>
+          <a href="#subjects">Дисциплины</a>
+          <a href="#showSchedule">Расписание</a>
+          <a href="#registration">Регистрация</a>
+        </aside>
+        <div class="center">
+          <section class="panel" id="subjects">
+            <h2>Изучаемые дисциплины</h2>
+            <div class="cards">
+              <article class="card">
+                <h3>Frontend-разработка</h3>
+                <p>На этом курсе мы изучаем семантическую верстку HTML5, CSS, а также основы JavaScript</p>
+              </article>
+              <article class="card">
+                <h3>Введение в программирование и алгоритмы</h3>
+                <p>На этом курсе мы изучаем основы языка C++</p>
+              </article>
+            </div>
+          </section>
+          <section id="registration" class="panel">
+            <h2>Регистрация</h2>
+            <p>Учебная форма. Используй тестовые данные. Пароль и фото никуда не отправляются.</p>
+            <form method="post" id="register" enctype="multipart/form-data" autocomplete="off">
+              <div class="pair">
+                <label>
+                  Имя
+                  <input name="first" maxlength="50" required />
+                </label>
+                <label>
+                  Фамилия
+                  <input name="last" maxlength="50" required />
+                </label>
+              </div>
+              <label>
+                Дата рождения
+                <input type="date" name="birthday" min="1900-01-01" required />
+              </label>
+              <fieldset>
+                <legend>Пол</legend>
+                <label>
+                  <input type="radio" name="sex" value="m" required />
+                  Мужской
+                </label>
+                <label>
+                  <input type="radio" name="sex" value="f" />
+                  Женский
+                </label>
+              </fieldset>
+              <label>
+                Страна
+                <select name="country" required>
+                  <option value="">Выбери страну</option>
+                  <option>Россия</option>
+                  <option>Беларусь</option>
+                  <option>Казахстан</option>
+                  <option>Другая</option>
+                </select>
+              </label>
+              <div class="pair">
+                <label>
+                  Пароль
+                  <input
+                    type="password"
+                    name="password"
+                    autocomplete="new-password"
+                    placeholder="От 8 символов"
+                    required
+                    minlength="8"
+                  />
+                </label>
+                <label>
+                  Подтверждение пароля
+                  <input type="password" name="repeat" autocomplete="new-password" required />
+                </label>
+              </div>
+              <label>
+                Фото (JPG, PNG до 5 МБ)
+                <input type="file" name="photo" accept="image/jpeg,image/png" />
+              </label>
+              <label>
+                <input name="agreement" type="checkbox" required />
+                Согласен с условиями регистрации
+              </label>
+              <button class="btn" type="submit">Отправить заявку</button>
+              <output></output>
+            </form>
+          </section>
+        </div>
+        <aside class="panel side profile">
+          <h3>Интересный факт</h3>
+          <p>Наша группа очень любит бургеры и пиццу</p>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap row">
+        <span>© 2026 Максим Кучеров</span>
+        <time id="clock"></time>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </footer>
+    <dialog id="sps" aria-labelledby="sps-heading">
+      <button class="close" aria-label="Закрыть">×</button>
+      <small>SPS / ДЕМО</small>
+      <h2 id="sps-heading">Мониторинг системы</h2>
+      <p>Учебная модель нагрузки. Значения генерируются в браузере.</p>
+      <div id="metrics" aria-live="polite"></div>
+      <button class="btn" id="update">Обновить демо-показатели ↻</button>
+      <form id="settings" method="post">
+        <label>
+          Порог предупреждения, %
+          <input id="limit" type="number" min="1" max="100" value="80" required />
+        </label>
+        <button>Применить настройки</button>
+        <output></output>
+      </form>
+    </dialog>
+  </body>
+</html>

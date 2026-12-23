@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Увлечения | Максим Кучеров</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="images/mark.svg" />
+    <script defer src="script.js"></script>
+    <meta
+      name="description"
+      content="Увлечения. Личный сайт Максима Кучерова, студента СКФУ, группа ПИЖ-б-о-26-1."
+    />
+    <link rel="canonical" href="https://eqata.github.io/website/hobby.html" />
+  </head>
+  <body id="top">
+    <header>
+      <div class="bar wrap">
+        <a href="index.html" class="brand">
+          <img src="images/mark.svg" width="46" height="32" alt="" />
+          KUCHEROV
+          <span>.dev</span>
+        </a>
+        <button id="burger" aria-controls="nav" aria-expanded="false" aria-label="Меню">
+          <i></i>
+          <i></i>
+          <i></i>
+        </button>
+        <nav id="nav" aria-label="Разделы">
+          <a href="index.html">Главная</a>
+          <a href="about.html">Обо мне</a>
+          <a href="friends.html">Друзья</a>
+          <a href="hobby.html" aria-current="page" class="active">Увлечения</a>
+          <a href="group.html">Группа</a>
+          <button data-open="sps">
+            SPS
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12h6l3-9 4 18 3-9h6"></path></svg>
+          </button>
+        </nav>
+        <div class="tools">
+          <button id="theme" aria-label="Переключить тему" title="Переключить тему">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+              ></path></svg
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"></path>
+            </svg>
+          </button>
+          <a class="github" href="https://github.com/eqata" target="_blank" rel="noopener noreferrer">
+            GitHub
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <small>Портфолио / 03</small>
+        <h1>
+          Мои увлечения<span>.</span>
+        </h1>
+      </div>
+      <section class="gallery panel" id="gallery">
+        <img id="slide" src="images/poet.jpg" alt="Осип Мандельштам" />
+        <div>
+          <small id="number">01 / 03</small>
+          <h2 id="caption" aria-live="polite">Поэзия Серебряного века</h2>
+          <div class="thumbs">
+            <button aria-pressed="true" data-caption="Поэзия Серебряного века">
+              <img src="images/poet.jpg" alt="Осип Мандельштам" />
+            </button>
+            <button aria-pressed="false" data-caption="Время с друзьями">
+              <img src="images/friends.jpg" alt="Друзья в аудитории" />
+            </button>
+            <button aria-pressed="false" data-caption="Веб-разработка">
+              <img src="images/knot.png" alt="Графика моего портфолио" />
+            </button>
+          </div>
+          <div class="actions">
+            <button id="prev">← Назад</button>
+            <button id="next">Вперёд →</button>
+          </div>
+        </div>
+      </section>
+      <div class="cards">
+        <a class="card" href="#literature"><h3>Литература ↘</h3></a>
+        <a class="card" href="#sport"><h3>Спорт ↘</h3></a>
+        <a class="card" href="#todo"><h3>Список дел ↘</h3></a>
+        <a class="card" href="#walk"><h3>Карта ↘</h3></a>
+      </div>
+      <div class="lower">
+        <aside class="side panel">
+          <h3>На странице</h3>
+          <a href="#literature">Любимый поэт</a>
+          <a href="#sport">Тренировки</a>
+          <a href="#todo">Список дел</a>
+          <a href="#walk">Место встречи</a>
+        </aside>
+        <div class="center">
+          <section class="panel" id="literature">
+            <p>
+              Осип Эмильевич Мандельштам - один из величайших русских поэтов двадцатого века, прозаик,
+              переводчик и эссеист. Его творчество относится к Серебряному веку русской литературы, где он
+              стал одним из главных представителей модернистского течения — акмеизма.
+            </p>
+            <h2>Мои любимые произведения</h2>
+            <ul>
+              <li>Шум времени</li>
+              <li>Четвёртая проза</li>
+              <li>Московские тетради</li>
+            </ul>
+            <h3>Любимая цитата</h3>
+            <blockquote>
+              Мне на плечи кидается век-волкодав,
+              <br />
+              Но не волк я по крови своей:
+              <br />
+              Запихай меня лучше, как шапку, в рукав
+              <br />
+              Жаркой шубы сибирских степей...
+            </blockquote>
+            <p>
+              Подробнее о биографии поэта читайте на портале
+              <a href="https://www.culture.ru" target="_blank" rel="noopener noreferrer">Культура.РФ</a>.
+            </p>
+          </section>
+          <section id="sport" class="panel">
+            <h2>Увлечение походом в зал</h2>
+            <p>
+              Помимо чтения, я регулярно тренируюсь со своими
+              <a href="friends.html">друзьями</a>, чтобы выполнить свои
+              <a href="about.html#health">цели по здоровью</a>.
+            </p>
+            <h3>Наше расписание тренировок</h3>
+            <ul>
+              <li>Понедельник - тренировка</li>
+              <li>Среда - тренировка</li>
+              <li>Пятница - тренировка</li>
+            </ul>
+            <div class="scroll" tabindex="0" role="region" aria-label="Чем я занимаюсь после пар">
+              <table>
+                <caption>Чем я занимаюсь после пар</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Увлечение</th>
+                    <th scope="col">Описание</th>
+                    <th scope="col">Оценка</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Литература</th>
+                    <td>Стихи и проза</td>
+                    <td>10/10</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Спорт</th>
+                    <td>Тренировки в зале</td>
+                    <td>9/10</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Программирование</th>
+                    <td>Личные проекты</td>
+                    <td>10/10</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="3">Оценка по десятибалльной шкале</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+          </section>
+          <section class="panel" id="todo">
+            <small>Планы</small>
+            <h2>Список дел</h2>
+            <form method="post" id="tasks">
+              <label>
+                Новая задача
+                <input name="task" placeholder="Например, сходить в зал" maxlength="100" required />
+              </label>
+              <button class="btn">Добавить</button>
+              <output></output>
+            </form>
+            <ul id="items"></ul>
+            <p id="count" aria-live="polite"></p>
+          </section>
+          <section class="panel" id="walk">
+            <h2>Место встречи</h2>
+            <p>
+              Нажми на схему или используй стрелки, чтобы передвинуть метку. Координаты указаны в процентах
+              от левого верхнего угла.
+            </p>
+            <button id="map" aria-label="Схема прогулки"><span id="pin"></span></button>
+            <output id="coords">X = 50%, Y = 50%</output>
+          </section>
+        </div>
+        <aside class="panel side profile">
+          <h3>Интересный факт о моих хобби</h3>
+          <p>Такие хобби очень полезны для человека</p>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap row">
+        <span>© 2026 Максим Кучеров</span>
+        <time id="clock"></time>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </footer>
+    <dialog id="sps" aria-labelledby="sps-heading">
+      <button class="close" aria-label="Закрыть">×</button>
+      <small>SPS / ДЕМО</small>
+      <h2 id="sps-heading">Мониторинг системы</h2>
+      <p>Учебная модель нагрузки. Значения генерируются в браузере.</p>
+      <div id="metrics" aria-live="polite"></div>
+      <button class="btn" id="update">Обновить демо-показатели ↻</button>
+      <form id="settings" method="post">
+        <label>
+          Порог предупреждения, %
+          <input id="limit" type="number" min="1" max="100" value="80" required />
+        </label>
+        <button>Применить настройки</button>
+        <output></output>
+      </form>
+    </dialog>
+  </body>
+</html>

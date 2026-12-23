@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 280">
+<rect width="620" height="280" fill="#262739"/>
+<path fill="#284743" d="M0 0H190L126 165 0 150ZM470 0H620V108L512 140Z"/>
+<path stroke="#474960" stroke-width="8" fill="none" d="M0 95L620 197M0 40L620 140M0 230L620 250M80 0L33 280M388 0L338 280M293 0L229 280M600 0L510 280"/>
+<path stroke="#737794" stroke-width="15" fill="none" d="M0 145L620 250M203 0L112 280M446 0L475 280M175 85L620 7"/>
+<g fill="#e1defe" font-size="16" font-family="Arial,sans-serif" text-anchor="middle"><text x="88" y="72">Парк</text><text x="324" y="112">Университет</text><text x="540" y="78">Сквер</text><text x="201" y="216">Кафе</text><text x="540" y="174">Спортзал</text></g></svg>

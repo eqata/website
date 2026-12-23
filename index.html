@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Главная | Максим Кучеров</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="images/mark.svg" />
+    <script defer src="script.js"></script>
+    <meta
+      name="description"
+      content="Главная. Личный сайт Максима Кучерова, студента СКФУ, группа ПИЖ-б-о-26-1."
+    />
+    <link rel="canonical" href="https://eqata.github.io/website/" />
+  </head>
+  <body id="top">
+    <header>
+      <div class="bar wrap">
+        <a href="index.html" class="brand">
+          <img src="images/mark.svg" width="46" height="32" alt="" />
+          KUCHEROV
+          <span>.dev</span>
+        </a>
+        <button id="burger" aria-controls="nav" aria-expanded="false" aria-label="Меню">
+          <i></i>
+          <i></i>
+          <i></i>
+        </button>
+        <nav id="nav" aria-label="Разделы">
+          <a href="index.html" aria-current="page" class="active">Главная</a>
+          <a href="about.html">Обо мне</a>
+          <a href="friends.html">Друзья</a>
+          <a href="hobby.html">Увлечения</a>
+          <a href="group.html">Группа</a>
+          <button data-open="sps">
+            SPS
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12h6l3-9 4 18 3-9h6"></path></svg>
+          </button>
+        </nav>
+        <div class="tools">
+          <button id="theme" aria-label="Переключить тему" title="Переключить тему">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+              ></path></svg
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"></path>
+            </svg>
+          </button>
+          <a class="github" href="https://github.com/eqata" target="_blank" rel="noopener noreferrer">
+            GitHub
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- Приветственное начало -->
+    <main class="wrap">
+      <section class="hero" id="welcome">
+        <div>
+          <small class="status">Личное портфолио</small>
+          <h1>
+            Максим
+            <br />
+            Кучеров<span>.</span>
+          </h1>
+          <p>
+            Мне 17 лет. Учусь на программной инженерии
+            <br class="wide" />
+            в СКФУ, группа
+            <b>ПИЖ-б-о-26-1</b>.
+          </p>
+          <div class="actions">
+            <a href="about.html" class="btn">
+              Узнать обо мне
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+            </a>
+            <button data-open="hello">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 11a8 8 0 0 1-8 8H5l-3 2 2-6a9 9 0 1 1 16-4M8 11h.2M12 11h.2M16 11h.2"></path>
+              </svg>
+              Показать приветствие
+            </button>
+          </div>
+        </div>
+        <div class="art" aria-hidden="true">
+          <div class="orbit"></div>
+          <img src="images/knot.png" alt="" />
+          <i>+</i>
+          <i>+</i>
+          <i>+</i>
+          <i>+</i>
+        </div>
+      </section>
+      <dialog id="hello" aria-labelledby="g-title">
+        <button class="close" aria-label="Закрыть">×</button>
+        <small>ПИЖ-б-о-26-1</small>
+        <h2 id="g-title">Привет, я Максим!</h2>
+        <p>
+          Рад видеть тебя на моём сайте. Здесь можно познакомиться с моими друзьями и узнать, чем я
+          занимаюсь после пар.
+        </p>
+        <a class="btn" href="friends.html">
+          К друзьям
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+        </a>
+      </dialog>
+      <section id="sections">
+        <div class="row section-title">
+          <h2>Разделы сайта</h2>
+          <a href="#contact">Связаться со мной ↓</a>
+        </div>
+        <div class="cards">
+          <a class="card link" href="about.html">
+            <div class="row">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M15.5 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0M5 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1"
+                ></path></svg
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+            </div>
+            <h3>Обо мне</h3>
+            <p>Планы и навыки</p>
+          </a>
+          <a class="card link" href="friends.html">
+            <div class="row">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M13 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0M2 20a6 6 0 0 1 6-6h3a6 6 0 0 1 6 6M16 5q6 3 0 6M18 14q4 1 4 6"
+                ></path></svg
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+            </div>
+            <h3>Друзья</h3>
+            <p>Иван, Рома и Юра</p>
+          </a>
+          <a class="card link" href="hobby.html">
+            <div class="row">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21 3 12C-2 5 7 0 12 7c5-7 14-2 9 5Z"></path></svg
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+            </div>
+            <h3>Увлечения</h3>
+            <p>Поэзия, зал и код</p>
+          </a>
+          <a class="card link" href="group.html">
+            <div class="row">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M2 9l10-5 10 5-10 5ZM6 12v5q6 5 12 0v-5M22 9v7"></path></svg
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+            </div>
+            <h3>Группа</h3>
+            <p>Занятия и расписание</p>
+          </a>
+        </div>
+      </section>
+      <div class="banner row">
+        <span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12h6l3-9 4 18 3-9h6"></path></svg>
+          SPS
+        </span>
+        <button data-open="sps">
+          Открыть мониторинг системы
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+        </button>
+      </div>
+      <div class="lower">
+        <aside class="side panel">
+          <h3>На странице</h3>
+          <a href="#welcome">Приветствие</a>
+          <a href="#sections">Разделы сайта</a>
+          <a href="#news">Новости</a>
+          <a href="#contact">Обратная связь</a>
+        </aside>
+        <div class="center">
+          <section id="news" class="panel">
+            <h2>Последние новости</h2>
+            <div class="news-row">
+              <article>
+                <h4>Приступил к выполнению проекта с друзьями</h4>
+              </article>
+              <article>
+                <h4>Мой план на год</h4>
+                <p><a href="about.html#plan">Перейти к плану</a></p>
+              </article>
+            </div>
+            <form method="post" id="subscribe">
+              <label>
+                Электронная почта
+                <input type="email" name="email" placeholder="name@example.com" required />
+              </label>
+              <button class="btn" type="submit">Подписаться</button>
+              <output></output>
+            </form>
+          </section>
+          <section class="panel" id="contact">
+            <h2>Обратная связь</h2>
+            <p>
+              Формы учебные. Подписка и отправка работают в демонстрационном режиме. Написать мне можно
+              <a href="https://vk.ru/eqata">во ВКонтакте</a>.
+            </p>
+            <form method="post" id="feedback">
+              <label>
+                Имя
+                <input name="name" required minlength="2" maxlength="60" autocomplete="name" />
+              </label>
+              <label>
+                Электронная почта
+                <input type="email" name="email" required autocomplete="email" />
+              </label>
+              <label>
+                Тема
+                <input name="subject" required maxlength="100" />
+              </label>
+              <label>
+                Сообщение
+                <textarea name="message" rows="4" required maxlength="1500"></textarea>
+              </label>
+              <label>
+                <input name="agree" type="checkbox" required />
+                Согласен на обработку данных
+              </label>
+              <button class="btn" type="submit">Отправить</button>
+              <output></output>
+            </form>
+          </section>
+        </div>
+        <aside class="panel side profile">
+          <h3>Контакты</h3>
+          <p>
+            Моя страница ВКонтакте:
+            <a href="https://vk.ru/eqata" target="_blank" rel="noopener noreferrer">Перейти в профиль ВК</a>
+          </p>
+          <a href="https://github.com/eqata">Мой GitHub</a>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap row">
+        <span>© 2026 Максим Кучеров</span>
+        <time id="clock"></time>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </footer>
+    <dialog id="sps" aria-labelledby="sps-heading">
+      <button class="close" aria-label="Закрыть">×</button>
+      <small>SPS / ДЕМО</small>
+      <h2 id="sps-heading">Мониторинг системы</h2>
+      <p>Учебная модель нагрузки. Значения генерируются в браузере.</p>
+      <div id="metrics" aria-live="polite"></div>
+      <button class="btn" id="update">Обновить демо-показатели ↻</button>
+      <form id="settings" method="post">
+        <label>
+          Порог предупреждения, %
+          <input id="limit" type="number" min="1" max="100" value="80" required />
+        </label>
+        <button>Применить настройки</button>
+        <output></output>
+      </form>
+    </dialog>
+  </body>
+</html>

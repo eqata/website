@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Друзья | Максим Кучеров</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="images/mark.svg" />
+    <script defer src="script.js"></script>
+    <meta
+      name="description"
+      content="Друзья. Личный сайт Максима Кучерова, студента СКФУ, группа ПИЖ-б-о-26-1."
+    />
+    <link rel="canonical" href="https://eqata.github.io/website/friends.html" />
+  </head>
+  <body id="top">
+    <header>
+      <div class="bar wrap">
+        <a href="index.html" class="brand">
+          <img src="images/mark.svg" width="46" height="32" alt="" />
+          KUCHEROV
+          <span>.dev</span>
+        </a>
+        <button id="burger" aria-controls="nav" aria-expanded="false" aria-label="Меню">
+          <i></i>
+          <i></i>
+          <i></i>
+        </button>
+        <nav id="nav" aria-label="Разделы">
+          <a href="index.html">Главная</a>
+          <a href="about.html">Обо мне</a>
+          <a href="friends.html" aria-current="page" class="active">Друзья</a>
+          <a href="hobby.html">Увлечения</a>
+          <a href="group.html">Группа</a>
+          <button data-open="sps">
+            SPS
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12h6l3-9 4 18 3-9h6"></path></svg>
+          </button>
+        </nav>
+        <div class="tools">
+          <button id="theme" aria-label="Переключить тему" title="Переключить тему">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+              ></path></svg
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"></path>
+            </svg>
+          </button>
+          <a class="github" href="https://github.com/eqata" target="_blank" rel="noopener noreferrer">
+            GitHub
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <small>Портфолио / 02</small>
+        <h1>
+          Мои друзья<span>.</span>
+        </h1>
+      </div>
+      <div class="friends" id="friendlist">
+        <article class="card">
+          <img src="images/friend1.jpg" alt="Иван" />
+          <h3>Иван</h3>
+          <p>У него есть крутой гироскутер</p>
+        </article>
+        <article class="card">
+          <img src="images/friend2.jpg" alt="Рома" />
+          <h3>Рома</h3>
+          <p>У него крутые кроссовки</p>
+        </article>
+        <article class="card">
+          <img src="images/friend3.jpg" alt="Юра" />
+          <h3>Юра</h3>
+          <p>Любит танки</p>
+        </article>
+      </div>
+      <div class="actions">
+        <button class="btn" data-toggle="newfriend" aria-expanded="false" aria-controls="newfriend">
+          Добавить друга
+        </button>
+        <a href="#contacts">Контакты ↓</a>
+      </div>
+      <form id="newfriend" class="panel" hidden method="post">
+        <label>
+          Имя друга
+          <input name="friend" maxlength="40" required />
+        </label>
+        <button>Подтвердить</button>
+        <output></output>
+      </form>
+      <div class="lower">
+        <aside class="side panel">
+          <h3>На странице</h3>
+          <a href="#friendlist">Список друзей</a>
+          <a href="#aboutfriends">Общее фото</a>
+          <a href="#contacts">Контакты</a>
+        </aside>
+        <div class="center">
+          <section id="contacts" class="panel">
+            <h2>Контакты друзей</h2>
+            <div class="scroll" tabindex="0" role="region" aria-label="Пример контактной книги">
+              <table>
+                <caption>Пример контактной книги</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Имя</th>
+                    <th scope="col">Телефон</th>
+                    <th scope="col">Email</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Иван</th>
+                    <td>+7 (9••) •••-••-••</td>
+                    <td>ivan@example.com</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Рома</th>
+                    <td>+7 (9••) •••-••-••</td>
+                    <td>roma@example.com</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Юра</th>
+                    <td>+7 (9••) •••-••-••</td>
+                    <td>yura@example.com</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="3">Телефоны скрыты, адреса вымышлены.</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+            <button id="copy">Скопировать контакты</button>
+            <output id="copied"></output>
+          </section>
+          <section id="aboutfriends" class="panel">
+            <h2>Кратко о друзьях</h2>
+            <p>У меня три друга. Мы хорошо проводим время вместе, а с одним из них ходим в зал.</p>
+            <img src="images/friends.jpg" alt="Общая фотография" class="photo" />
+          </section>
+        </div>
+        <aside class="panel side profile">
+          <h3>Интересный факт</h3>
+          <p>Друзья - это люди, с которыми можно разделить и радость, и трудности</p>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap row">
+        <span>© 2026 Максим Кучеров</span>
+        <time id="clock"></time>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </footer>
+    <dialog id="sps" aria-labelledby="sps-heading">
+      <button class="close" aria-label="Закрыть">×</button>
+      <small>SPS / ДЕМО</small>
+      <h2 id="sps-heading">Мониторинг системы</h2>
+      <p>Учебная модель нагрузки. Значения генерируются в браузере.</p>
+      <div id="metrics" aria-live="polite"></div>
+      <button class="btn" id="update">Обновить демо-показатели ↻</button>
+      <form id="settings" method="post">
+        <label>
+          Порог предупреждения, %
+          <input id="limit" type="number" min="1" max="100" value="80" required />
+        </label>
+        <button>Применить настройки</button>
+        <output></output>
+      </form>
+    </dialog>
+  </body>
+</html>
